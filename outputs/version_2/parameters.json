@@ -1,0 +1,16 @@
+{
+  "length": 0.02,
+  "nz": 201,
+  "duration": 0.005,
+  "dt": 1e-06,
+  "gamma": 267522189.96689257,
+  "gradient": 0.002,
+  "amplitude": 1.75e-05,
+  "bandwidth": 500.0,
+  "T1": "infinity",
+  "T2": "infinity",
+  "detuning": 50,
+  "rf_offset": 0,
+  "chirp": 100000,
+  "complex_rf": false
+}
